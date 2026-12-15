@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.log
+server/data/
+.vite/
+coverage/
+.DS_Store
+Thumbs.db
+firmware/**/build/

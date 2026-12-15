@@ -1,0 +1,3976 @@
+{
+  "_note": "ALL DATA HERE IS ILLUSTRATIVE DEMO DATA. Brand names, manufacturers, licence numbers, prices, pharmacies, batch alerts and evidence statuses are invented for the prototype. Molecule names are real; molecule information is a short general summary and must be verified by a clinician before real use. Replace with verified sources (CDSCO licences, NPPA prices, PMBJP product list, lab CoAs) before any real use.",
+  "manufacturers": [
+    {
+      "id": "mfr_brandwell",
+      "name": "Brandwell Pharma Ltd",
+      "city": "Mumbai",
+      "country": "India",
+      "established": 1984,
+      "licence_no": "MH/DEMO/1021",
+      "licence_authority": "State drug controller (demo)",
+      "licence_valid_until": "2028-03-31",
+      "about": "Large branded-medicine company (fictional).",
+      "evidence": {
+        "LICENCE": {
+          "status": "verified",
+          "ref": "MH/DEMO/1021",
+          "valid_until": "2028-03-31"
+        },
+        "GMP": {
+          "status": "verified",
+          "ref": "GMP-DEMO-4471",
+          "valid_until": "2027-09-30"
+        },
+        "WHO_GMP": {
+          "status": "verified",
+          "ref": "WHO-GMP-DEMO-118",
+          "valid_until": "2027-06-30"
+        }
+      }
+    },
+    {
+      "id": "mfr_jancare",
+      "name": "JanCare Generics",
+      "city": "Ahmedabad",
+      "country": "India",
+      "established": 2009,
+      "licence_no": "GJ/DEMO/3307",
+      "licence_authority": "State drug controller (demo)",
+      "licence_valid_until": "2028-12-31",
+      "about": "Supplies batch-tested generics to public generic medicine stores (fictional).",
+      "evidence": {
+        "LICENCE": {
+          "status": "verified",
+          "ref": "GJ/DEMO/3307",
+          "valid_until": "2028-12-31"
+        },
+        "GMP": {
+          "status": "verified",
+          "ref": "GMP-DEMO-5520",
+          "valid_until": "2027-11-30"
+        },
+        "WHO_GMP": {
+          "status": "verified",
+          "ref": "WHO-GMP-DEMO-240",
+          "valid_until": "2027-08-31"
+        },
+        "NSQ_CHECK": {
+          "status": "verified",
+          "ref": "Demo alert list Nov 2026",
+          "notes": "No batches in the demo quality-alert list"
+        }
+      }
+    },
+    {
+      "id": "mfr_sunrise",
+      "name": "Sunrise Labs",
+      "city": "Hyderabad",
+      "country": "India",
+      "established": 1998,
+      "licence_no": "TS/DEMO/0912",
+      "licence_authority": "State drug controller (demo)",
+      "licence_valid_until": "2027-10-31",
+      "about": "Mid-size generic manufacturer (fictional).",
+      "evidence": {
+        "LICENCE": {
+          "status": "verified",
+          "ref": "TS/DEMO/0912",
+          "valid_until": "2027-10-31"
+        },
+        "GMP": {
+          "status": "verified",
+          "ref": "GMP-DEMO-3391",
+          "valid_until": "2027-05-31"
+        },
+        "WHO_GMP": {
+          "status": "unavailable",
+          "notes": "No WHO-GMP certificate submitted"
+        }
+      }
+    },
+    {
+      "id": "mfr_genease",
+      "name": "GenEase Formulations",
+      "city": "Solan",
+      "country": "India",
+      "established": 2016,
+      "licence_no": "HP/DEMO/7781",
+      "licence_authority": "State drug controller (demo)",
+      "licence_valid_until": "2027-03-31",
+      "about": "Contract manufacturer of generics (fictional).",
+      "evidence": {
+        "LICENCE": {
+          "status": "verified",
+          "ref": "HP/DEMO/7781",
+          "valid_until": "2027-03-31"
+        },
+        "GMP": {
+          "status": "unverified",
+          "ref": "GMP-DEMO-8802",
+          "notes": "Certificate uploaded, not yet checked against the issuing authority"
+        },
+        "NSQ_CHECK": {
+          "status": "flagged",
+          "ref": "Demo alert list Aug 2026",
+          "notes": "One batch appears in the demo quality-alert list (dissolution failure)"
+        }
+      }
+    },
+    {
+      "id": "mfr_medivista",
+      "name": "Medivista Healthcare",
+      "city": "Bengaluru",
+      "country": "India",
+      "established": 1991,
+      "licence_no": "KA/DEMO/2045",
+      "licence_authority": "State drug controller (demo)",
+      "licence_valid_until": "2028-06-30",
+      "about": "Branded-medicine company (fictional).",
+      "evidence": {
+        "LICENCE": {
+          "status": "verified",
+          "ref": "KA/DEMO/2045",
+          "valid_until": "2028-06-30"
+        },
+        "GMP": {
+          "status": "verified",
+          "ref": "GMP-DEMO-1270",
+          "valid_until": "2027-12-31"
+        },
+        "WHO_GMP": {
+          "status": "verified",
+          "ref": "WHO-GMP-DEMO-077",
+          "valid_until": "2027-10-31"
+        }
+      }
+    },
+    {
+      "id": "mfr_arogya",
+      "name": "Arogya Remedies",
+      "city": "Mysuru",
+      "country": "India",
+      "established": 2012,
+      "licence_no": "KA/DEMO/5598",
+      "licence_authority": "State drug controller (demo)",
+      "licence_valid_until": "2027-07-31",
+      "about": "Regional generic manufacturer (fictional).",
+      "evidence": {
+        "LICENCE": {
+          "status": "verified",
+          "ref": "KA/DEMO/5598",
+          "valid_until": "2027-07-31"
+        },
+        "GMP": {
+          "status": "expired",
+          "ref": "GMP-DEMO-6614",
+          "valid_until": "2026-08-31",
+          "notes": "Renewal not yet submitted"
+        },
+        "WHO_GMP": {
+          "status": "unavailable"
+        }
+      }
+    }
+  ],
+  "pharmacies": [
+    {
+      "id": "ph_jak",
+      "name": "Jan Aushadhi Kendra (demo store)",
+      "kind": "jan_aushadhi",
+      "address": "Ward 7 market road, Tumakuru (demo address)",
+      "city": "Tumakuru",
+      "phone": "+91 90000 00001",
+      "hours": "8:00 AM - 9:00 PM",
+      "distance_km": 1.2
+    },
+    {
+      "id": "ph_sanjeevini",
+      "name": "Sanjeevini Medicals (demo)",
+      "kind": "retail",
+      "address": "Main road, Tumakuru (demo address)",
+      "city": "Tumakuru",
+      "phone": "+91 90000 00002",
+      "hours": "7:30 AM - 10:30 PM",
+      "distance_km": 0.6
+    },
+    {
+      "id": "ph_citycare",
+      "name": "CityCare Pharmacy (demo)",
+      "kind": "chain",
+      "address": "City centre, Tumakuru (demo address)",
+      "city": "Tumakuru",
+      "phone": "+91 90000 00003",
+      "hours": "Open 24 hours",
+      "distance_km": 2.4
+    }
+  ],
+  "medicines": [
+    {
+      "id": "med_glucora500",
+      "brand_name": "Glucora 500",
+      "generic_name": "Metformin 500 mg",
+      "ingredients": [
+        {
+          "name": "Metformin hydrochloride",
+          "strength": "500 mg"
+        }
+      ],
+      "strength": "500 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_brandwell",
+      "kind": "branded",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Type 2 diabetes (lowers blood sugar)",
+      "typical_doses_per_day": 2,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch GL-2611 (demo)"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 38,
+          "mrp": 40,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 38,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        },
+        {
+          "pharmacy_id": "ph_citycare",
+          "price": 36,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-03"
+        }
+      ],
+      "molecule_id": "metformin"
+    },
+    {
+      "id": "med_metf500_jc",
+      "brand_name": "JanCare Metformin 500",
+      "generic_name": "Metformin 500 mg",
+      "ingredients": [
+        {
+          "name": "Metformin hydrochloride",
+          "strength": "500 mg"
+        }
+      ],
+      "strength": "500 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_jancare",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "jan_aushadhi": true,
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Type 2 diabetes (lowers blood sugar)",
+      "typical_doses_per_day": 2,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch JC-MF-2611 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0042"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 9,
+          "mrp": 10,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_jak",
+          "price": 9,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-10"
+        }
+      ],
+      "molecule_id": "metformin"
+    },
+    {
+      "id": "med_metf500_sl",
+      "brand_name": "Sunrise Metformin 500",
+      "generic_name": "Metformin 500 mg",
+      "ingredients": [
+        {
+          "name": "Metformin hydrochloride",
+          "strength": "500 mg"
+        }
+      ],
+      "strength": "500 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_sunrise",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Type 2 diabetes (lowers blood sugar)",
+      "typical_doses_per_day": 2,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch SL-M5-1810 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "unverified",
+          "ref": "BE-DEMO-0310",
+          "notes": "Report uploaded, awaiting review"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 16,
+          "mrp": 17,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-11-20"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 16,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        },
+        {
+          "pharmacy_id": "ph_citycare",
+          "price": 15,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-03"
+        }
+      ],
+      "molecule_id": "metformin"
+    },
+    {
+      "id": "med_metf500sr_ge",
+      "brand_name": "GenEase Metformin SR 500",
+      "generic_name": "Metformin SR 500 mg",
+      "ingredients": [
+        {
+          "name": "Metformin hydrochloride",
+          "strength": "500 mg"
+        }
+      ],
+      "strength": "500 mg",
+      "form": "tablet",
+      "release_type": "SR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_genease",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Type 2 diabetes (lowers blood sugar)",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "unavailable"
+        },
+        "BE_STUDY": {
+          "status": "unavailable"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 22,
+          "mrp": 24,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-06-10"
+        }
+      ],
+      "molecule_id": "metformin"
+    },
+    {
+      "id": "med_statora10",
+      "brand_name": "Statora 10",
+      "generic_name": "Atorvastatin 10 mg",
+      "ingredients": [
+        {
+          "name": "Atorvastatin calcium",
+          "strength": "10 mg"
+        }
+      ],
+      "strength": "10 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_medivista",
+      "kind": "branded",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C",
+      "uses": "High cholesterol (protects heart and blood vessels)",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch ST-1012 (demo)"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 112,
+          "mrp": 118,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 112,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        },
+        {
+          "pharmacy_id": "ph_citycare",
+          "price": 106,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-03"
+        }
+      ],
+      "molecule_id": "atorvastatin"
+    },
+    {
+      "id": "med_atorva10_jc",
+      "brand_name": "JanCare Atorvastatin 10",
+      "generic_name": "Atorvastatin 10 mg",
+      "ingredients": [
+        {
+          "name": "Atorvastatin calcium",
+          "strength": "10 mg"
+        }
+      ],
+      "strength": "10 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_jancare",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "jan_aushadhi": true,
+      "storage": "Store below 30°C",
+      "uses": "High cholesterol (protects heart and blood vessels)",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch JC-AT-2609 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0057"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 14,
+          "mrp": 15,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_jak",
+          "price": 14,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-10"
+        }
+      ],
+      "molecule_id": "atorvastatin"
+    },
+    {
+      "id": "med_atorva10_sl",
+      "brand_name": "Sunrise Atorvastatin 10",
+      "generic_name": "Atorvastatin 10 mg",
+      "ingredients": [
+        {
+          "name": "Atorvastatin calcium",
+          "strength": "10 mg"
+        }
+      ],
+      "strength": "10 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_sunrise",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C",
+      "uses": "High cholesterol (protects heart and blood vessels)",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch SL-AT-1709 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0128"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 32,
+          "mrp": 34,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-11-28"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 32,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        },
+        {
+          "pharmacy_id": "ph_citycare",
+          "price": 30,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-03"
+        }
+      ],
+      "molecule_id": "atorvastatin"
+    },
+    {
+      "id": "med_atorva20_jc",
+      "brand_name": "JanCare Atorvastatin 20",
+      "generic_name": "Atorvastatin 20 mg",
+      "ingredients": [
+        {
+          "name": "Atorvastatin calcium",
+          "strength": "20 mg"
+        }
+      ],
+      "strength": "20 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_jancare",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "jan_aushadhi": true,
+      "storage": "Store below 30°C",
+      "uses": "High cholesterol (protects heart and blood vessels)",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch JC-AT20-2610 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0058"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 22,
+          "mrp": 24,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_jak",
+          "price": 22,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-10"
+        }
+      ],
+      "molecule_id": "atorvastatin"
+    },
+    {
+      "id": "med_amlorae5",
+      "brand_name": "Amlorae 5",
+      "generic_name": "Amlodipine 5 mg",
+      "ingredients": [
+        {
+          "name": "Amlodipine besilate",
+          "strength": "5 mg"
+        }
+      ],
+      "strength": "5 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 15,
+      "manufacturer_id": "mfr_brandwell",
+      "kind": "branded",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C, protect from light",
+      "uses": "High blood pressure",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch AM-1503 (demo)"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 54,
+          "mrp": 58,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 54,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        }
+      ],
+      "molecule_id": "amlodipine"
+    },
+    {
+      "id": "med_amlo5_jc",
+      "brand_name": "JanCare Amlodipine 5",
+      "generic_name": "Amlodipine 5 mg",
+      "ingredients": [
+        {
+          "name": "Amlodipine besilate",
+          "strength": "5 mg"
+        }
+      ],
+      "strength": "5 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_jancare",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "jan_aushadhi": true,
+      "storage": "Store below 30°C, protect from light",
+      "uses": "High blood pressure",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch JC-AM-2611 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0061"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 6,
+          "mrp": 7,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_jak",
+          "price": 6,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-10"
+        }
+      ],
+      "molecule_id": "amlodipine"
+    },
+    {
+      "id": "med_amlo5_ar",
+      "brand_name": "Arogya Amlodipine 5",
+      "generic_name": "Amlodipine 5 mg",
+      "ingredients": [
+        {
+          "name": "Amlodipine besilate",
+          "strength": "5 mg"
+        }
+      ],
+      "strength": "5 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_arogya",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C, protect from light",
+      "uses": "High blood pressure",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "unverified",
+          "ref": "Batch AR-AM-0926 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "unavailable"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 12,
+          "mrp": 13,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-11-15"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 12,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        }
+      ],
+      "molecule_id": "amlodipine"
+    },
+    {
+      "id": "med_telmora40",
+      "brand_name": "Telmora 40",
+      "generic_name": "Telmisartan 40 mg",
+      "ingredients": [
+        {
+          "name": "Telmisartan",
+          "strength": "40 mg"
+        }
+      ],
+      "strength": "40 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 15,
+      "manufacturer_id": "mfr_medivista",
+      "kind": "branded",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C",
+      "uses": "High blood pressure",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch TM-1101 (demo)"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 165,
+          "mrp": 172,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_citycare",
+          "price": 158,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-03"
+        }
+      ],
+      "molecule_id": "telmisartan"
+    },
+    {
+      "id": "med_telmi40_jc",
+      "brand_name": "JanCare Telmisartan 40",
+      "generic_name": "Telmisartan 40 mg",
+      "ingredients": [
+        {
+          "name": "Telmisartan",
+          "strength": "40 mg"
+        }
+      ],
+      "strength": "40 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_jancare",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "jan_aushadhi": true,
+      "storage": "Store below 30°C",
+      "uses": "High blood pressure",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch JC-TL-2610 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0070"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 20,
+          "mrp": 22,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_jak",
+          "price": 20,
+          "in_stock": false,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-10"
+        }
+      ],
+      "molecule_id": "telmisartan"
+    },
+    {
+      "id": "med_telmi40_sl",
+      "brand_name": "Sunrise Telmisartan 40",
+      "generic_name": "Telmisartan 40 mg",
+      "ingredients": [
+        {
+          "name": "Telmisartan",
+          "strength": "40 mg"
+        }
+      ],
+      "strength": "40 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_sunrise",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C",
+      "uses": "High blood pressure",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch SL-TL-0811 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "unverified",
+          "ref": "BE-DEMO-0331"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 45,
+          "mrp": 48,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-11-25"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 45,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        }
+      ],
+      "molecule_id": "telmisartan"
+    },
+    {
+      "id": "med_pantovia40",
+      "brand_name": "Pantovia 40",
+      "generic_name": "Pantoprazole 40 mg",
+      "ingredients": [
+        {
+          "name": "Pantoprazole sodium",
+          "strength": "40 mg"
+        }
+      ],
+      "strength": "40 mg",
+      "form": "tablet",
+      "release_type": "DR",
+      "pack_size": 15,
+      "manufacturer_id": "mfr_brandwell",
+      "kind": "branded",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Acidity, reflux and stomach ulcers",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch PV-0911 (demo)"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 185,
+          "mrp": 190,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 185,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        },
+        {
+          "pharmacy_id": "ph_citycare",
+          "price": 176,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-03"
+        }
+      ],
+      "molecule_id": "pantoprazole"
+    },
+    {
+      "id": "med_panto40_jc",
+      "brand_name": "JanCare Pantoprazole 40",
+      "generic_name": "Pantoprazole 40 mg",
+      "ingredients": [
+        {
+          "name": "Pantoprazole sodium",
+          "strength": "40 mg"
+        }
+      ],
+      "strength": "40 mg",
+      "form": "tablet",
+      "release_type": "DR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_jancare",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "jan_aushadhi": true,
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Acidity, reflux and stomach ulcers",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch JC-PZ-2611 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0083"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 12,
+          "mrp": 13,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_jak",
+          "price": 12,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-10"
+        }
+      ],
+      "molecule_id": "pantoprazole"
+    },
+    {
+      "id": "med_panto40_ar",
+      "brand_name": "Arogya Pantoprazole 40",
+      "generic_name": "Pantoprazole 40 mg",
+      "ingredients": [
+        {
+          "name": "Pantoprazole sodium",
+          "strength": "40 mg"
+        }
+      ],
+      "strength": "40 mg",
+      "form": "tablet",
+      "release_type": "DR",
+      "pack_size": 15,
+      "manufacturer_id": "mfr_arogya",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Acidity, reflux and stomach ulcers",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch AR-PZ-0526 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "unavailable"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 48,
+          "mrp": 52,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-06-01"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 48,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-06-01"
+        }
+      ],
+      "molecule_id": "pantoprazole"
+    },
+    {
+      "id": "med_pyrexol650",
+      "brand_name": "Pyrexol 650",
+      "generic_name": "Paracetamol 650 mg",
+      "ingredients": [
+        {
+          "name": "Paracetamol",
+          "strength": "650 mg"
+        }
+      ],
+      "strength": "650 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 15,
+      "manufacturer_id": "mfr_medivista",
+      "kind": "branded",
+      "rx_schedule": "OTC",
+      "storage": "Store below 30°C",
+      "uses": "Fever and pain",
+      "typical_doses_per_day": 3,
+      "course_days": 5,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch PX-1206 (demo)"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 33,
+          "mrp": 34,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 33,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        }
+      ],
+      "molecule_id": "paracetamol"
+    },
+    {
+      "id": "med_para650_jc",
+      "brand_name": "JanCare Paracetamol 650",
+      "generic_name": "Paracetamol 650 mg",
+      "ingredients": [
+        {
+          "name": "Paracetamol",
+          "strength": "650 mg"
+        }
+      ],
+      "strength": "650 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_jancare",
+      "kind": "generic",
+      "rx_schedule": "OTC",
+      "jan_aushadhi": true,
+      "storage": "Store below 30°C",
+      "uses": "Fever and pain",
+      "typical_doses_per_day": 3,
+      "course_days": 5,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch JC-PC-2612 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0090"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 10,
+          "mrp": 11,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_jak",
+          "price": 10,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-10"
+        }
+      ],
+      "molecule_id": "paracetamol"
+    },
+    {
+      "id": "med_cetrova10",
+      "brand_name": "Cetrova 10",
+      "generic_name": "Cetirizine 10 mg",
+      "ingredients": [
+        {
+          "name": "Cetirizine dihydrochloride",
+          "strength": "10 mg"
+        }
+      ],
+      "strength": "10 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_brandwell",
+      "kind": "branded",
+      "rx_schedule": "OTC",
+      "storage": "Store below 30°C",
+      "uses": "Allergy, sneezing and itching",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch CV-1010 (demo)"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 28,
+          "mrp": 30,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 28,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        }
+      ],
+      "molecule_id": "cetirizine"
+    },
+    {
+      "id": "med_cetri10_jc",
+      "brand_name": "JanCare Cetirizine 10",
+      "generic_name": "Cetirizine 10 mg",
+      "ingredients": [
+        {
+          "name": "Cetirizine dihydrochloride",
+          "strength": "10 mg"
+        }
+      ],
+      "strength": "10 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_jancare",
+      "kind": "generic",
+      "rx_schedule": "OTC",
+      "jan_aushadhi": true,
+      "storage": "Store below 30°C",
+      "uses": "Allergy, sneezing and itching",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch JC-CT-2611 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0094"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 4,
+          "mrp": 5,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_jak",
+          "price": 4,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-10"
+        }
+      ],
+      "molecule_id": "cetirizine"
+    },
+    {
+      "id": "med_clavira625",
+      "brand_name": "Clavira 625",
+      "generic_name": "Amoxicillin + Clavulanic acid 625 mg",
+      "ingredients": [
+        {
+          "name": "Amoxicillin",
+          "strength": "500 mg"
+        },
+        {
+          "name": "Clavulanic acid",
+          "strength": "125 mg"
+        }
+      ],
+      "strength": "625 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_medivista",
+      "kind": "branded",
+      "rx_schedule": "H",
+      "storage": "Store below 25°C in a dry place",
+      "uses": "Bacterial infections (antibiotic)",
+      "typical_doses_per_day": 2,
+      "course_days": 5,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch CL-1105 (demo)"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 210,
+          "mrp": 220,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_citycare",
+          "price": 199,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-03"
+        }
+      ],
+      "molecule_id": "amoxicillin_clavulanate"
+    },
+    {
+      "id": "med_amoxclav_jc",
+      "brand_name": "JanCare Amoxicillin-Clavulanate 625",
+      "generic_name": "Amoxicillin + Clavulanic acid 625 mg",
+      "ingredients": [
+        {
+          "name": "Amoxicillin",
+          "strength": "500 mg"
+        },
+        {
+          "name": "Clavulanic acid",
+          "strength": "125 mg"
+        }
+      ],
+      "strength": "625 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_jancare",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "jan_aushadhi": true,
+      "storage": "Store below 25°C in a dry place",
+      "uses": "Bacterial infections (antibiotic)",
+      "typical_doses_per_day": 2,
+      "course_days": 5,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch JC-AC-2610 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0101"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 68,
+          "mrp": 72,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_jak",
+          "price": 68,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-10"
+        }
+      ],
+      "molecule_id": "amoxicillin_clavulanate"
+    },
+    {
+      "id": "med_amoxclav_ge",
+      "brand_name": "GenEase Amox-Clav 625",
+      "generic_name": "Amoxicillin + Clavulanic acid 625 mg",
+      "ingredients": [
+        {
+          "name": "Amoxicillin",
+          "strength": "500 mg"
+        },
+        {
+          "name": "Clavulanic acid",
+          "strength": "125 mg"
+        }
+      ],
+      "strength": "625 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 6,
+      "manufacturer_id": "mfr_genease",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "storage": "Store below 25°C in a dry place",
+      "uses": "Bacterial infections (antibiotic)",
+      "typical_doses_per_day": 2,
+      "course_days": 5,
+      "evidence": {
+        "COA": {
+          "status": "unverified",
+          "ref": "Batch GE-AC-0712 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "unavailable"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 70,
+          "mrp": 75,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-02"
+        }
+      ],
+      "molecule_id": "amoxicillin_clavulanate"
+    },
+    {
+      "id": "med_pyrexol500",
+      "brand_name": "Pyrexol 500",
+      "generic_name": "Paracetamol 500 mg",
+      "ingredients": [
+        {
+          "name": "Paracetamol",
+          "strength": "500 mg"
+        }
+      ],
+      "strength": "500 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_medivista",
+      "kind": "branded",
+      "rx_schedule": "OTC",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Fever and pain",
+      "typical_doses_per_day": 3,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch PX-2609 (demo)"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 32,
+          "mrp": 32,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 32,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        },
+        {
+          "pharmacy_id": "ph_citycare",
+          "price": 32,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-03"
+        }
+      ],
+      "course_days": 5,
+      "molecule_id": "paracetamol"
+    },
+    {
+      "id": "med_para500_jc",
+      "brand_name": "JanCare Paracetamol 500",
+      "generic_name": "Paracetamol 500 mg",
+      "ingredients": [
+        {
+          "name": "Paracetamol",
+          "strength": "500 mg"
+        }
+      ],
+      "strength": "500 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_jancare",
+      "kind": "generic",
+      "rx_schedule": "OTC",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Fever and pain",
+      "typical_doses_per_day": 3,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch JP-2611 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0501"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 12,
+          "mrp": 12,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_jak",
+          "price": 12,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        }
+      ],
+      "jan_aushadhi": true,
+      "course_days": 5,
+      "molecule_id": "paracetamol"
+    },
+    {
+      "id": "med_para500_sl",
+      "brand_name": "Sunrise Paracetamol 500",
+      "generic_name": "Paracetamol 500 mg",
+      "ingredients": [
+        {
+          "name": "Paracetamol",
+          "strength": "500 mg"
+        }
+      ],
+      "strength": "500 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_sunrise",
+      "kind": "generic",
+      "rx_schedule": "OTC",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Fever and pain",
+      "typical_doses_per_day": 3,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch SP-2608 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "unverified",
+          "ref": "BE-DEMO-0502",
+          "notes": "Report uploaded, awaiting review"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 18,
+          "mrp": 18,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 18,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        },
+        {
+          "pharmacy_id": "ph_citycare",
+          "price": 17,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-03"
+        }
+      ],
+      "course_days": 5,
+      "molecule_id": "paracetamol"
+    },
+    {
+      "id": "med_ibuvia400",
+      "brand_name": "Ibuvia 400",
+      "generic_name": "Ibuprofen 400 mg",
+      "ingredients": [
+        {
+          "name": "Ibuprofen",
+          "strength": "400 mg"
+        }
+      ],
+      "strength": "400 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 15,
+      "manufacturer_id": "mfr_brandwell",
+      "kind": "branded",
+      "rx_schedule": "OTC",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Pain, swelling and fever",
+      "typical_doses_per_day": 3,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch IB-2610 (demo)"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 28,
+          "mrp": 28,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 28,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        }
+      ],
+      "course_days": 5,
+      "molecule_id": "ibuprofen"
+    },
+    {
+      "id": "med_ibu400_jc",
+      "brand_name": "JanCare Ibuprofen 400",
+      "generic_name": "Ibuprofen 400 mg",
+      "ingredients": [
+        {
+          "name": "Ibuprofen",
+          "strength": "400 mg"
+        }
+      ],
+      "strength": "400 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_jancare",
+      "kind": "generic",
+      "rx_schedule": "OTC",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Pain, swelling and fever",
+      "typical_doses_per_day": 3,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch JI-2611 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0511"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 8,
+          "mrp": 8,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_jak",
+          "price": 8,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        }
+      ],
+      "jan_aushadhi": true,
+      "course_days": 5,
+      "molecule_id": "ibuprofen"
+    },
+    {
+      "id": "med_ibu400_sl",
+      "brand_name": "Sunrise Ibuprofen 400",
+      "generic_name": "Ibuprofen 400 mg",
+      "ingredients": [
+        {
+          "name": "Ibuprofen",
+          "strength": "400 mg"
+        }
+      ],
+      "strength": "400 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 15,
+      "manufacturer_id": "mfr_sunrise",
+      "kind": "generic",
+      "rx_schedule": "OTC",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Pain, swelling and fever",
+      "typical_doses_per_day": 3,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch SI-2609 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "unavailable"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 15,
+          "mrp": 15,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 15,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        }
+      ],
+      "course_days": 5,
+      "molecule_id": "ibuprofen"
+    },
+    {
+      "id": "med_losacor50",
+      "brand_name": "Losacor 50",
+      "generic_name": "Losartan 50 mg",
+      "ingredients": [
+        {
+          "name": "Losartan",
+          "strength": "50 mg"
+        }
+      ],
+      "strength": "50 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 15,
+      "manufacturer_id": "mfr_medivista",
+      "kind": "branded",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "High blood pressure",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch LC-2610 (demo)"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 98,
+          "mrp": 98,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_citycare",
+          "price": 94,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-03"
+        }
+      ],
+      "molecule_id": "losartan"
+    },
+    {
+      "id": "med_losar50_jc",
+      "brand_name": "JanCare Losartan 50",
+      "generic_name": "Losartan 50 mg",
+      "ingredients": [
+        {
+          "name": "Losartan",
+          "strength": "50 mg"
+        }
+      ],
+      "strength": "50 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_jancare",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "High blood pressure",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch JL-2611 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0521"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 14,
+          "mrp": 14,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_jak",
+          "price": 14,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        }
+      ],
+      "jan_aushadhi": true,
+      "molecule_id": "losartan"
+    },
+    {
+      "id": "med_losar50_ar",
+      "brand_name": "Arogya Losartan 50",
+      "generic_name": "Losartan 50 mg",
+      "ingredients": [
+        {
+          "name": "Losartan",
+          "strength": "50 mg"
+        }
+      ],
+      "strength": "50 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_arogya",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "High blood pressure",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "unverified",
+          "ref": "Batch AL-2608 (demo)",
+          "notes": "Report uploaded, awaiting review"
+        },
+        "BE_STUDY": {
+          "status": "unavailable"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 25,
+          "mrp": 25,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 25,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        }
+      ],
+      "molecule_id": "losartan"
+    },
+    {
+      "id": "med_azithrix500",
+      "brand_name": "Azithrix 500",
+      "generic_name": "Azithromycin 500 mg",
+      "ingredients": [
+        {
+          "name": "Azithromycin",
+          "strength": "500 mg"
+        }
+      ],
+      "strength": "500 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 3,
+      "manufacturer_id": "mfr_brandwell",
+      "kind": "branded",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Bacterial infections (antibiotic)",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch AX-2609 (demo)"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 118,
+          "mrp": 118,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 118,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        },
+        {
+          "pharmacy_id": "ph_citycare",
+          "price": 112,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-03"
+        }
+      ],
+      "course_days": 3,
+      "molecule_id": "azithromycin"
+    },
+    {
+      "id": "med_azithro500_jc",
+      "brand_name": "JanCare Azithromycin 500",
+      "generic_name": "Azithromycin 500 mg",
+      "ingredients": [
+        {
+          "name": "Azithromycin",
+          "strength": "500 mg"
+        }
+      ],
+      "strength": "500 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 3,
+      "manufacturer_id": "mfr_jancare",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Bacterial infections (antibiotic)",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch JZ-2611 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0531"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 62,
+          "mrp": 62,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_jak",
+          "price": 62,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        }
+      ],
+      "jan_aushadhi": true,
+      "course_days": 3,
+      "molecule_id": "azithromycin"
+    },
+    {
+      "id": "med_azithro500_ge",
+      "brand_name": "GenEase Azithromycin 500",
+      "generic_name": "Azithromycin 500 mg",
+      "ingredients": [
+        {
+          "name": "Azithromycin",
+          "strength": "500 mg"
+        }
+      ],
+      "strength": "500 mg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 3,
+      "manufacturer_id": "mfr_genease",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Bacterial infections (antibiotic)",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "unavailable"
+        },
+        "BE_STUDY": {
+          "status": "unavailable"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 55,
+          "mrp": 55,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        }
+      ],
+      "course_days": 3,
+      "molecule_id": "azithromycin"
+    },
+    {
+      "id": "med_omevia20",
+      "brand_name": "Omevia 20",
+      "generic_name": "Omeprazole 20 mg",
+      "ingredients": [
+        {
+          "name": "Omeprazole",
+          "strength": "20 mg"
+        }
+      ],
+      "strength": "20 mg",
+      "form": "capsule",
+      "release_type": "DR",
+      "pack_size": 15,
+      "manufacturer_id": "mfr_medivista",
+      "kind": "branded",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Acidity, reflux and stomach ulcers",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch OM-2610 (demo)"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 72,
+          "mrp": 72,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 72,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        }
+      ],
+      "pack_unit": "capsules",
+      "molecule_id": "omeprazole"
+    },
+    {
+      "id": "med_omep20_jc",
+      "brand_name": "JanCare Omeprazole 20",
+      "generic_name": "Omeprazole 20 mg",
+      "ingredients": [
+        {
+          "name": "Omeprazole",
+          "strength": "20 mg"
+        }
+      ],
+      "strength": "20 mg",
+      "form": "capsule",
+      "release_type": "DR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_jancare",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Acidity, reflux and stomach ulcers",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch JO-2611 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0541"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 11,
+          "mrp": 11,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_jak",
+          "price": 11,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        }
+      ],
+      "pack_unit": "capsules",
+      "jan_aushadhi": true,
+      "molecule_id": "omeprazole"
+    },
+    {
+      "id": "med_omep20_sl",
+      "brand_name": "Sunrise Omeprazole 20",
+      "generic_name": "Omeprazole 20 mg",
+      "ingredients": [
+        {
+          "name": "Omeprazole",
+          "strength": "20 mg"
+        }
+      ],
+      "strength": "20 mg",
+      "form": "capsule",
+      "release_type": "DR",
+      "pack_size": 10,
+      "manufacturer_id": "mfr_sunrise",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Acidity, reflux and stomach ulcers",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch SO-2609 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "unverified",
+          "ref": "BE-DEMO-0542",
+          "notes": "Report uploaded, awaiting review"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 20,
+          "mrp": 20,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_sanjeevini",
+          "price": 20,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        },
+        {
+          "pharmacy_id": "ph_citycare",
+          "price": 19,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-03"
+        }
+      ],
+      "pack_unit": "capsules",
+      "molecule_id": "omeprazole"
+    },
+    {
+      "id": "med_thyrovia50",
+      "brand_name": "Thyrovia 50 mcg",
+      "generic_name": "Levothyroxine 50 mcg",
+      "ingredients": [
+        {
+          "name": "Levothyroxine",
+          "strength": "50 mcg"
+        }
+      ],
+      "strength": "50 mcg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 100,
+      "manufacturer_id": "mfr_brandwell",
+      "kind": "branded",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Underactive thyroid",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch TV-2610 (demo)"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 235,
+          "mrp": 235,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_citycare",
+          "price": 230,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-03"
+        }
+      ],
+      "molecule_id": "levothyroxine"
+    },
+    {
+      "id": "med_levo50_jc",
+      "brand_name": "JanCare Levothyroxine 50 mcg",
+      "generic_name": "Levothyroxine 50 mcg",
+      "ingredients": [
+        {
+          "name": "Levothyroxine",
+          "strength": "50 mcg"
+        }
+      ],
+      "strength": "50 mcg",
+      "form": "tablet",
+      "release_type": "IR",
+      "pack_size": 100,
+      "manufacturer_id": "mfr_jancare",
+      "kind": "generic",
+      "rx_schedule": "H",
+      "storage": "Store below 30°C in a dry place",
+      "uses": "Underactive thyroid",
+      "typical_doses_per_day": 1,
+      "evidence": {
+        "COA": {
+          "status": "verified",
+          "ref": "Batch JT-2611 (demo)"
+        },
+        "BE_STUDY": {
+          "status": "verified",
+          "ref": "BE-DEMO-0551"
+        }
+      },
+      "prices": [
+        {
+          "pharmacy_id": null,
+          "price": 110,
+          "mrp": 110,
+          "source": "Demo reference list (MRP)",
+          "updated_at": "2026-12-01"
+        },
+        {
+          "pharmacy_id": "ph_jak",
+          "price": 110,
+          "source": "Pharmacy listing (demo)",
+          "updated_at": "2026-12-05"
+        }
+      ],
+      "jan_aushadhi": true,
+      "molecule_id": "levothyroxine"
+    }
+  ],
+  "molecules": [
+    {
+      "id": "paracetamol",
+      "name": "Paracetamol",
+      "aliases": [
+        "acetaminophen",
+        "calpol",
+        "crocin",
+        "dolo",
+        "febrex",
+        "metacin",
+        "pacimol",
+        "paracetamol ip",
+        "paracip"
+      ],
+      "drug_class": "Pain and fever medicine",
+      "uses": "Relieves mild to moderate pain and lowers fever.",
+      "how_to_take": "Usually every 6 to 8 hours as the label or your doctor says. Do not take more than the daily maximum on the label.",
+      "cautions": [
+        "Do not take other medicines that also contain paracetamol at the same time.",
+        "Ask your doctor first if you have liver problems or drink alcohol regularly."
+      ],
+      "source": "Standard drug-label summary (prototype)",
+      "status": "unverified",
+      "side_effects": [
+        "Rare at normal doses",
+        "Liver damage if taken in overdose",
+        "Skin rash (rare)"
+      ],
+      "rx": "otc",
+      "brands": [
+        "calpol",
+        "crocin",
+        "dolo",
+        "febrex",
+        "metacin",
+        "pacimol",
+        "paracip"
+      ]
+    },
+    {
+      "id": "ibuprofen",
+      "name": "Ibuprofen",
+      "aliases": [
+        "advil",
+        "brufen",
+        "ibugesic",
+        "ibuprofen ip",
+        "motrin"
+      ],
+      "drug_class": "Pain and swelling medicine (NSAID)",
+      "uses": "Relieves pain, swelling and fever.",
+      "how_to_take": "Take with or after food, with water.",
+      "cautions": [
+        "Ask your doctor first if you have stomach ulcers, kidney disease, asthma or are pregnant.",
+        "Do not combine with other pain-and-swelling medicines (NSAIDs) unless your doctor says so."
+      ],
+      "source": "Standard drug-label summary (prototype)",
+      "status": "unverified",
+      "side_effects": [
+        "Stomach upset or acidity",
+        "Headache or dizziness",
+        "Fluid retention"
+      ],
+      "rx": "otc",
+      "brands": [
+        "advil",
+        "brufen",
+        "ibugesic",
+        "motrin"
+      ]
+    },
+    {
+      "id": "metformin",
+      "name": "Metformin",
+      "aliases": [
+        "glucophage",
+        "gluformin",
+        "glycomet",
+        "metformin hcl",
+        "metformin hydrochloride",
+        "metformin ip",
+        "obimet"
+      ],
+      "drug_class": "Blood sugar medicine",
+      "uses": "Helps control blood sugar in type 2 diabetes.",
+      "how_to_take": "Take with or just after a meal to reduce stomach upset.",
+      "cautions": [
+        "Tell your doctor if you have kidney problems.",
+        "Stomach upset is common at the start. Do not stop without asking your doctor."
+      ],
+      "source": "Standard drug-label summary (prototype)",
+      "status": "unverified",
+      "side_effects": [
+        "Nausea or loose stools",
+        "Metallic taste",
+        "Stomach discomfort at the start"
+      ],
+      "rx": "rx",
+      "brands": [
+        "glucophage",
+        "gluformin",
+        "glycomet",
+        "obimet"
+      ]
+    },
+    {
+      "id": "atorvastatin",
+      "name": "Atorvastatin",
+      "aliases": [
+        "atorlip",
+        "atorva",
+        "atorvastatin calcium",
+        "atorvastatin ip",
+        "lipitor",
+        "storvas",
+        "tonact"
+      ],
+      "drug_class": "Cholesterol medicine (statin)",
+      "uses": "Lowers cholesterol to reduce the risk of heart disease.",
+      "how_to_take": "Take at the same time every day, as your doctor advises.",
+      "cautions": [
+        "Tell your doctor about unexplained muscle pain or weakness.",
+        "Not for use in pregnancy."
+      ],
+      "source": "Standard drug-label summary (prototype)",
+      "status": "unverified",
+      "side_effects": [
+        "Muscle ache",
+        "Headache",
+        "Stomach upset"
+      ],
+      "rx": "rx",
+      "brands": [
+        "atorlip",
+        "atorva",
+        "lipitor",
+        "storvas",
+        "tonact"
+      ]
+    },
+    {
+      "id": "amlodipine",
+      "name": "Amlodipine",
+      "aliases": [
+        "amlodipine besilate",
+        "amlodipine besylate",
+        "amlodipine ip",
+        "amlokind",
+        "amlong",
+        "norvasc",
+        "stamlo"
+      ],
+      "drug_class": "Blood pressure medicine",
+      "uses": "Lowers blood pressure and helps prevent chest pain.",
+      "how_to_take": "Once a day at about the same time. Keep taking it even if you feel well.",
+      "cautions": [
+        "Ankle swelling and dizziness can happen. Tell your doctor if they bother you."
+      ],
+      "source": "Standard drug-label summary (prototype)",
+      "status": "unverified",
+      "side_effects": [
+        "Swelling of ankles",
+        "Flushing or headache",
+        "Tiredness"
+      ],
+      "rx": "rx",
+      "brands": [
+        "amlokind",
+        "amlong",
+        "norvasc",
+        "stamlo"
+      ]
+    },
+    {
+      "id": "telmisartan",
+      "name": "Telmisartan",
+      "aliases": [
+        "micardis",
+        "telma",
+        "telmisartan ip",
+        "telsartan"
+      ],
+      "drug_class": "Blood pressure medicine",
+      "uses": "Lowers blood pressure.",
+      "how_to_take": "Once a day at about the same time. Keep taking it even if you feel well.",
+      "cautions": [
+        "Not for use in pregnancy.",
+        "Your doctor may check your kidney function and potassium from time to time."
+      ],
+      "source": "Standard drug-label summary (prototype)",
+      "status": "unverified",
+      "side_effects": [
+        "Dizziness",
+        "Back pain",
+        "Stuffy nose"
+      ],
+      "rx": "rx",
+      "brands": [
+        "micardis",
+        "telma",
+        "telsartan"
+      ]
+    },
+    {
+      "id": "losartan",
+      "name": "Losartan",
+      "aliases": [
+        "cozaar",
+        "losar",
+        "losartan ip",
+        "losartan potassium",
+        "repace"
+      ],
+      "drug_class": "Blood pressure medicine",
+      "uses": "Lowers blood pressure.",
+      "how_to_take": "Once a day at about the same time. Keep taking it even if you feel well.",
+      "cautions": [
+        "Not for use in pregnancy.",
+        "Stand up slowly if you feel dizzy."
+      ],
+      "source": "Standard drug-label summary (prototype)",
+      "status": "unverified",
+      "side_effects": [
+        "Dizziness",
+        "Tiredness",
+        "Stuffy nose"
+      ],
+      "rx": "rx",
+      "brands": [
+        "cozaar",
+        "losar",
+        "repace"
+      ]
+    },
+    {
+      "id": "pantoprazole",
+      "name": "Pantoprazole",
+      "aliases": [
+        "pan-d",
+        "pantocid",
+        "pantodac",
+        "pantop",
+        "pantoprazole ip",
+        "pantoprazole sodium",
+        "protonix"
+      ],
+      "drug_class": "Acid reducer (PPI)",
+      "uses": "Treats acidity, reflux and stomach ulcers.",
+      "how_to_take": "Usually once a day, 30 to 60 minutes before breakfast. Swallow whole.",
+      "cautions": [
+        "Long-term use should be reviewed by your doctor."
+      ],
+      "source": "Standard drug-label summary (prototype)",
+      "status": "unverified",
+      "side_effects": [
+        "Headache",
+        "Loose stools or constipation",
+        "Stomach upset"
+      ],
+      "rx": "rx",
+      "brands": [
+        "pan-d",
+        "pantocid",
+        "pantodac",
+        "pantop",
+        "protonix"
+      ]
+    },
+    {
+      "id": "omeprazole",
+      "name": "Omeprazole",
+      "aliases": [
+        "ocid",
+        "omeprazole ip",
+        "omez",
+        "prilosec"
+      ],
+      "drug_class": "Acid reducer (PPI)",
+      "uses": "Treats acidity, reflux and stomach ulcers.",
+      "how_to_take": "Usually once a day before breakfast. Swallow the capsule whole.",
+      "cautions": [
+        "Long-term use should be reviewed by your doctor."
+      ],
+      "source": "Standard drug-label summary (prototype)",
+      "status": "unverified",
+      "side_effects": [
+        "Headache",
+        "Stomach upset",
+        "Loose stools"
+      ],
+      "rx": "rx",
+      "brands": [
+        "ocid",
+        "omez",
+        "prilosec"
+      ]
+    },
+    {
+      "id": "cetirizine",
+      "name": "Cetirizine",
+      "aliases": [
+        "alerid",
+        "cetirizine hcl",
+        "cetirizine hydrochloride",
+        "cetirizine ip",
+        "cetzine",
+        "okacet",
+        "zyrtec"
+      ],
+      "drug_class": "Allergy medicine (antihistamine)",
+      "uses": "Relieves sneezing, runny nose, itching and hives.",
+      "how_to_take": "Once a day, often at night.",
+      "cautions": [
+        "It can cause drowsiness. Be careful when driving and avoid alcohol."
+      ],
+      "source": "Standard drug-label summary (prototype)",
+      "status": "unverified",
+      "side_effects": [
+        "Sleepiness",
+        "Dry mouth",
+        "Headache"
+      ],
+      "rx": "otc",
+      "brands": [
+        "alerid",
+        "cetzine",
+        "okacet",
+        "zyrtec"
+      ]
+    },
+    {
+      "id": "amoxicillin_clavulanate",
+      "name": "Amoxicillin + Clavulanic acid",
+      "aliases": [
+        "amoxycillin and potassium clavulanate",
+        "amoxyclav",
+        "augmentin",
+        "clavam",
+        "clavulanate potassium",
+        "clavulanic acid",
+        "co-amoxiclav",
+        "moxclav"
+      ],
+      "drug_class": "Antibiotic",
+      "uses": "Treats bacterial infections when prescribed by a doctor.",
+      "how_to_take": "Take at the start of a meal. Finish the full course your doctor gave you.",
+      "cautions": [
+        "Antibiotics should only be taken on a doctor's prescription.",
+        "Tell your doctor if you are allergic to penicillin."
+      ],
+      "source": "Standard drug-label summary (prototype)",
+      "status": "unverified",
+      "side_effects": [
+        "Loose stools",
+        "Nausea",
+        "Skin rash (stop and call your doctor)"
+      ],
+      "rx": "rx",
+      "brands": [
+        "augmentin",
+        "clavam",
+        "moxclav"
+      ]
+    },
+    {
+      "id": "azithromycin",
+      "name": "Azithromycin",
+      "aliases": [
+        "azee",
+        "azithral",
+        "azithromycin dihydrate",
+        "azithromycin ip",
+        "aziwok",
+        "zithromax"
+      ],
+      "drug_class": "Antibiotic",
+      "uses": "Treats some bacterial infections when prescribed by a doctor.",
+      "how_to_take": "Take as your doctor prescribes and finish the full course.",
+      "cautions": [
+        "Antibiotics should only be taken on a doctor's prescription.",
+        "Tell your doctor if you have heart rhythm problems or liver problems."
+      ],
+      "source": "Standard drug-label summary (prototype)",
+      "status": "unverified",
+      "side_effects": [
+        "Loose stools",
+        "Nausea",
+        "Stomach pain"
+      ],
+      "rx": "rx",
+      "brands": [
+        "azee",
+        "azithral",
+        "aziwok",
+        "zithromax"
+      ]
+    },
+    {
+      "id": "levothyroxine",
+      "name": "Levothyroxine",
+      "aliases": [
+        "eltroxin",
+        "l-thyroxine",
+        "levothyroxine sodium",
+        "thyronorm",
+        "thyrox",
+        "thyroxine"
+      ],
+      "drug_class": "Thyroid hormone",
+      "uses": "Replaces thyroid hormone when the thyroid is underactive.",
+      "how_to_take": "Take on an empty stomach, 30 to 60 minutes before breakfast, at the same time every day.",
+      "cautions": [
+        "Do not change brand or dose without your doctor. Blood tests are needed from time to time."
+      ],
+      "source": "Standard drug-label summary (prototype)",
+      "status": "unverified",
+      "side_effects": [
+        "Fast heartbeat if the dose is too high",
+        "Trouble sleeping",
+        "Weight changes"
+      ],
+      "rx": "rx",
+      "brands": [
+        "eltroxin",
+        "thyronorm",
+        "thyrox"
+      ]
+    },
+    {
+      "id": "diclofenac",
+      "name": "Diclofenac",
+      "aliases": [
+        "voveran",
+        "voltaren",
+        "dynapar",
+        "diclofenac sodium"
+      ],
+      "drug_class": "Pain and inflammation medicine (NSAID)",
+      "rx": "rx",
+      "uses": "Relieves pain and swelling, for example in joint pain, muscle pain and after injury.",
+      "how_to_take": "Usually after food with a glass of water, for the shortest time needed.",
+      "cautions": [
+        "Avoid if you have stomach ulcers, kidney problems or are in late pregnancy unless your doctor says so.",
+        "Do not combine with other pain killers of the same type."
+      ],
+      "side_effects": [
+        "Stomach upset or acidity",
+        "Headache or dizziness",
+        "Rarely: black stools or swelling of feet"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "dynapar",
+        "voltaren",
+        "voveran"
+      ]
+    },
+    {
+      "id": "aspirin",
+      "name": "Aspirin",
+      "aliases": [
+        "ecosprin",
+        "disprin",
+        "acetylsalicylic acid",
+        "loprin"
+      ],
+      "drug_class": "Blood thinner and pain medicine",
+      "rx": "otc",
+      "uses": "Low doses help prevent clots in people at risk of heart attack or stroke. Higher doses relieve pain and fever.",
+      "how_to_take": "After food. Low-dose tablets are usually taken once a day, only as your doctor advises.",
+      "cautions": [
+        "Do not give to children with fever.",
+        "Avoid if you have stomach ulcers or bleeding problems."
+      ],
+      "side_effects": [
+        "Stomach irritation",
+        "Easy bruising or bleeding",
+        "Heartburn"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "disprin",
+        "ecosprin",
+        "loprin"
+      ]
+    },
+    {
+      "id": "naproxen",
+      "name": "Naproxen",
+      "aliases": [
+        "naprosyn",
+        "naprox",
+        "xenobid"
+      ],
+      "drug_class": "Pain and inflammation medicine (NSAID)",
+      "rx": "rx",
+      "uses": "Relieves pain and swelling in joints, muscles and period pain.",
+      "how_to_take": "With food or milk, as your doctor advises.",
+      "cautions": [
+        "Not for people with stomach ulcers or severe kidney problems.",
+        "Do not combine with other NSAID pain killers."
+      ],
+      "side_effects": [
+        "Stomach upset",
+        "Dizziness",
+        "Fluid retention"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "naprosyn",
+        "naprox",
+        "xenobid"
+      ]
+    },
+    {
+      "id": "aceclofenac",
+      "name": "Aceclofenac",
+      "aliases": [
+        "zerodol",
+        "aceclo",
+        "hifenac",
+        "dolokind"
+      ],
+      "drug_class": "Pain and inflammation medicine (NSAID)",
+      "rx": "rx",
+      "uses": "Relieves pain and stiffness in joints and muscles.",
+      "how_to_take": "After food, usually twice a day as advised.",
+      "cautions": [
+        "Use the shortest course possible; avoid with ulcers or kidney disease.",
+        "Tell your doctor if you take blood thinners."
+      ],
+      "side_effects": [
+        "Stomach pain or acidity",
+        "Dizziness",
+        "Skin rash in some people"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "aceclo",
+        "dolokind",
+        "hifenac",
+        "zerodol"
+      ]
+    },
+    {
+      "id": "glimepiride",
+      "name": "Glimepiride",
+      "aliases": [
+        "amaryl",
+        "glimestar",
+        "glimy",
+        "glimisave"
+      ],
+      "drug_class": "Diabetes medicine (sulfonylurea)",
+      "rx": "rx",
+      "uses": "Helps lower blood sugar in type 2 diabetes.",
+      "how_to_take": "Once a day with the first meal. Do not skip meals.",
+      "cautions": [
+        "Can cause low blood sugar if you skip meals or take too much.",
+        "Keep a sugar source handy."
+      ],
+      "side_effects": [
+        "Low blood sugar (shakiness, sweating, hunger)",
+        "Weight gain",
+        "Nausea"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "amaryl",
+        "glimestar",
+        "glimisave",
+        "glimy"
+      ]
+    },
+    {
+      "id": "gliclazide",
+      "name": "Gliclazide",
+      "aliases": [
+        "diamicron",
+        "glizid",
+        "glycigon",
+        "reclide"
+      ],
+      "drug_class": "Diabetes medicine (sulfonylurea)",
+      "rx": "rx",
+      "uses": "Helps lower blood sugar in type 2 diabetes.",
+      "how_to_take": "With breakfast or the main meal, as prescribed.",
+      "cautions": [
+        "Can cause low blood sugar; do not skip meals.",
+        "Tell your doctor about kidney or liver problems."
+      ],
+      "side_effects": [
+        "Low blood sugar",
+        "Stomach upset",
+        "Weight gain"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "diamicron",
+        "glizid",
+        "glycigon",
+        "reclide"
+      ]
+    },
+    {
+      "id": "sitagliptin",
+      "name": "Sitagliptin",
+      "aliases": [
+        "januvia",
+        "zita",
+        "istavel",
+        "sitagliptin phosphate"
+      ],
+      "drug_class": "Diabetes medicine (DPP-4 inhibitor)",
+      "rx": "rx",
+      "uses": "Helps control blood sugar in type 2 diabetes, often along with metformin.",
+      "how_to_take": "Once a day, with or without food.",
+      "cautions": [
+        "Tell your doctor about kidney or pancreas problems.",
+        "Report severe stomach pain that does not go away."
+      ],
+      "side_effects": [
+        "Headache",
+        "Stuffy or runny nose",
+        "Stomach upset"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "istavel",
+        "januvia",
+        "zita"
+      ]
+    },
+    {
+      "id": "vildagliptin",
+      "name": "Vildagliptin",
+      "aliases": [
+        "galvus",
+        "zomelis",
+        "jalra",
+        "vilgyn"
+      ],
+      "drug_class": "Diabetes medicine (DPP-4 inhibitor)",
+      "rx": "rx",
+      "uses": "Helps control blood sugar in type 2 diabetes.",
+      "how_to_take": "Once or twice a day as prescribed, with or without food.",
+      "cautions": [
+        "Liver tests may be needed; tell your doctor about liver problems.",
+        "Report severe stomach pain."
+      ],
+      "side_effects": [
+        "Dizziness",
+        "Headache",
+        "Mild stomach upset"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "galvus",
+        "jalra",
+        "vilgyn",
+        "zomelis"
+      ]
+    },
+    {
+      "id": "teneligliptin",
+      "name": "Teneligliptin",
+      "aliases": [
+        "teneli",
+        "tenepure",
+        "zita plus",
+        "tenglyn"
+      ],
+      "drug_class": "Diabetes medicine (DPP-4 inhibitor)",
+      "rx": "rx",
+      "uses": "Helps control blood sugar in type 2 diabetes.",
+      "how_to_take": "Once a day, with or without food.",
+      "cautions": [
+        "Tell your doctor about heart rhythm problems or kidney disease.",
+        "Do not use in type 1 diabetes."
+      ],
+      "side_effects": [
+        "Constipation",
+        "Stomach upset",
+        "Low blood sugar when used with other diabetes medicines"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "teneli",
+        "tenepure",
+        "tenglyn",
+        "zita plus"
+      ]
+    },
+    {
+      "id": "pioglitazone",
+      "name": "Pioglitazone",
+      "aliases": [
+        "pioz",
+        "actos",
+        "piopan",
+        "pioglit"
+      ],
+      "drug_class": "Diabetes medicine (glitazone)",
+      "rx": "rx",
+      "uses": "Helps the body use insulin better in type 2 diabetes.",
+      "how_to_take": "Once a day with or without food.",
+      "cautions": [
+        "Not for people with heart failure.",
+        "Report sudden weight gain, swelling or breathlessness."
+      ],
+      "side_effects": [
+        "Weight gain",
+        "Swelling of feet",
+        "Tiredness"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "actos",
+        "pioglit",
+        "piopan",
+        "pioz"
+      ]
+    },
+    {
+      "id": "rosuvastatin",
+      "name": "Rosuvastatin",
+      "aliases": [
+        "rosuvas",
+        "crestor",
+        "rozavel",
+        "rosulip",
+        "rosuvastatin calcium"
+      ],
+      "drug_class": "Cholesterol medicine (statin)",
+      "rx": "rx",
+      "uses": "Lowers cholesterol to reduce the risk of heart attack and stroke.",
+      "how_to_take": "Once a day, at any time, usually with a regular routine.",
+      "cautions": [
+        "Report unexplained muscle pain or weakness.",
+        "Not for use in pregnancy."
+      ],
+      "side_effects": [
+        "Muscle ache",
+        "Headache",
+        "Stomach upset"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "crestor",
+        "rosulip",
+        "rosuvas",
+        "rozavel"
+      ]
+    },
+    {
+      "id": "simvastatin",
+      "name": "Simvastatin",
+      "aliases": [
+        "zocor",
+        "simvotin",
+        "simvas",
+        "simlo"
+      ],
+      "drug_class": "Cholesterol medicine (statin)",
+      "rx": "rx",
+      "uses": "Lowers cholesterol to reduce the risk of heart disease.",
+      "how_to_take": "Usually once a day in the evening.",
+      "cautions": [
+        "Avoid grapefruit juice in large amounts.",
+        "Report unexplained muscle pain."
+      ],
+      "side_effects": [
+        "Muscle ache",
+        "Stomach upset",
+        "Headache"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "simlo",
+        "simvas",
+        "simvotin",
+        "zocor"
+      ]
+    },
+    {
+      "id": "clopidogrel",
+      "name": "Clopidogrel",
+      "aliases": [
+        "plavix",
+        "clopitab",
+        "clopilet",
+        "deplatt"
+      ],
+      "drug_class": "Blood thinner (antiplatelet)",
+      "rx": "rx",
+      "uses": "Helps prevent clots in people with heart disease, stents or after a stroke.",
+      "how_to_take": "Once a day, with or without food. Do not stop on your own.",
+      "cautions": [
+        "Tell every doctor or dentist you take it before any procedure.",
+        "Report black stools or unusual bleeding."
+      ],
+      "side_effects": [
+        "Easy bruising",
+        "Nosebleeds",
+        "Stomach upset"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "clopilet",
+        "clopitab",
+        "deplatt",
+        "plavix"
+      ]
+    },
+    {
+      "id": "metoprolol",
+      "name": "Metoprolol",
+      "aliases": [
+        "metolar",
+        "betaloc",
+        "lopressor",
+        "metoprolol succinate",
+        "metoprolol tartrate"
+      ],
+      "drug_class": "Heart medicine (beta blocker)",
+      "rx": "rx",
+      "uses": "Lowers blood pressure, controls heart rate and helps in heart disease.",
+      "how_to_take": "Once or twice a day, as prescribed. Do not stop suddenly.",
+      "cautions": [
+        "Stopping suddenly can worsen heart problems.",
+        "Tell your doctor if you have asthma."
+      ],
+      "side_effects": [
+        "Tiredness",
+        "Slow heartbeat",
+        "Cold hands and feet"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "betaloc",
+        "lopressor",
+        "metolar"
+      ]
+    },
+    {
+      "id": "atenolol",
+      "name": "Atenolol",
+      "aliases": [
+        "tenormin",
+        "atenolol ip",
+        "betacard"
+      ],
+      "drug_class": "Heart medicine (beta blocker)",
+      "rx": "rx",
+      "uses": "Lowers blood pressure and controls heart rate.",
+      "how_to_take": "Once a day, as prescribed. Do not stop suddenly.",
+      "cautions": [
+        "Tell your doctor if you have asthma or diabetes.",
+        "Stopping suddenly can raise blood pressure sharply."
+      ],
+      "side_effects": [
+        "Tiredness",
+        "Cold hands and feet",
+        "Slow heartbeat"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "betacard",
+        "tenormin"
+      ]
+    },
+    {
+      "id": "ramipril",
+      "name": "Ramipril",
+      "aliases": [
+        "cardace",
+        "ramace",
+        "ramistar",
+        "altace"
+      ],
+      "drug_class": "Blood pressure and heart medicine (ACE inhibitor)",
+      "rx": "rx",
+      "uses": "Lowers blood pressure and protects the heart and kidneys.",
+      "how_to_take": "Once a day at the same time.",
+      "cautions": [
+        "Not for use in pregnancy.",
+        "Report swelling of the face or lips immediately."
+      ],
+      "side_effects": [
+        "Dry cough",
+        "Dizziness",
+        "Tiredness"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "altace",
+        "cardace",
+        "ramace",
+        "ramistar"
+      ]
+    },
+    {
+      "id": "olmesartan",
+      "name": "Olmesartan",
+      "aliases": [
+        "olmezest",
+        "olmat",
+        "olsar",
+        "benicar"
+      ],
+      "drug_class": "Blood pressure medicine (ARB)",
+      "rx": "rx",
+      "uses": "Lowers blood pressure.",
+      "how_to_take": "Once a day, with or without food.",
+      "cautions": [
+        "Not for use in pregnancy.",
+        "Get kidney tests done as your doctor advises."
+      ],
+      "side_effects": [
+        "Dizziness",
+        "Headache",
+        "Tiredness"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "benicar",
+        "olmat",
+        "olmezest",
+        "olsar"
+      ]
+    },
+    {
+      "id": "furosemide",
+      "name": "Furosemide",
+      "aliases": [
+        "lasix",
+        "frusemide",
+        "fruselac",
+        "furosemide ip"
+      ],
+      "drug_class": "Water tablet (diuretic)",
+      "rx": "rx",
+      "uses": "Removes extra water from the body in swelling, heart and kidney conditions.",
+      "how_to_take": "Usually in the morning so night-time urination is less.",
+      "cautions": [
+        "Drink and eat as your doctor advises; can lower potassium.",
+        "Report severe dizziness or cramps."
+      ],
+      "side_effects": [
+        "Frequent urination",
+        "Dizziness",
+        "Muscle cramps"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "fruselac",
+        "lasix"
+      ]
+    },
+    {
+      "id": "famotidine",
+      "name": "Famotidine",
+      "aliases": [
+        "famocid",
+        "pepcid",
+        "famotidine ip",
+        "topcid"
+      ],
+      "drug_class": "Acidity medicine (H2 blocker)",
+      "rx": "otc",
+      "uses": "Reduces stomach acid for acidity, heartburn and ulcers.",
+      "how_to_take": "Once or twice a day, before food or at bedtime.",
+      "cautions": [
+        "If acidity lasts more than two weeks, see a doctor.",
+        "Tell your doctor about kidney problems."
+      ],
+      "side_effects": [
+        "Headache",
+        "Constipation or loose stools",
+        "Dizziness"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "famocid",
+        "pepcid",
+        "topcid"
+      ]
+    },
+    {
+      "id": "esomeprazole",
+      "name": "Esomeprazole",
+      "aliases": [
+        "nexpro",
+        "nexium",
+        "esoz",
+        "raciper"
+      ],
+      "drug_class": "Acidity medicine (proton pump inhibitor)",
+      "rx": "rx",
+      "uses": "Reduces stomach acid for reflux, acidity and ulcers.",
+      "how_to_take": "Once a day, 30 minutes before breakfast, swallowed whole.",
+      "cautions": [
+        "Long-term use should be reviewed by a doctor.",
+        "Do not crush or chew capsules unless the label says so."
+      ],
+      "side_effects": [
+        "Headache",
+        "Stomach upset",
+        "Loose stools"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "esoz",
+        "nexium",
+        "nexpro",
+        "raciper"
+      ]
+    },
+    {
+      "id": "rabeprazole",
+      "name": "Rabeprazole",
+      "aliases": [
+        "razo",
+        "rabium",
+        "rablet",
+        "pariet"
+      ],
+      "drug_class": "Acidity medicine (proton pump inhibitor)",
+      "rx": "rx",
+      "uses": "Reduces stomach acid for reflux, acidity and ulcers.",
+      "how_to_take": "Once a day, usually before a meal, swallowed whole.",
+      "cautions": [
+        "Long-term use should be reviewed by a doctor.",
+        "Tell your doctor if you have liver problems."
+      ],
+      "side_effects": [
+        "Headache",
+        "Stomach upset",
+        "Dizziness"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "pariet",
+        "rabium",
+        "rablet",
+        "razo"
+      ]
+    },
+    {
+      "id": "domperidone",
+      "name": "Domperidone",
+      "aliases": [
+        "domstal",
+        "motilium",
+        "vomistop",
+        "domperidone ip"
+      ],
+      "drug_class": "Anti-nausea medicine",
+      "rx": "rx",
+      "uses": "Relieves nausea, vomiting and a bloated feeling.",
+      "how_to_take": "15 to 30 minutes before food, for the shortest time needed.",
+      "cautions": [
+        "Tell your doctor about heart rhythm problems.",
+        "Do not use for long periods without advice."
+      ],
+      "side_effects": [
+        "Dry mouth",
+        "Stomach cramps",
+        "Headache"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "domstal",
+        "motilium",
+        "vomistop"
+      ]
+    },
+    {
+      "id": "ondansetron",
+      "name": "Ondansetron",
+      "aliases": [
+        "emeset",
+        "zofran",
+        "vomikind",
+        "ondem"
+      ],
+      "drug_class": "Anti-nausea medicine",
+      "rx": "rx",
+      "uses": "Prevents and treats nausea and vomiting.",
+      "how_to_take": "As prescribed; an oral-dissolving tablet melts on the tongue.",
+      "cautions": [
+        "Tell your doctor about heart rhythm problems.",
+        "May cause constipation."
+      ],
+      "side_effects": [
+        "Headache",
+        "Constipation",
+        "Tiredness"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "emeset",
+        "ondem",
+        "vomikind",
+        "zofran"
+      ]
+    },
+    {
+      "id": "loperamide",
+      "name": "Loperamide",
+      "aliases": [
+        "imodium",
+        "loperamide hydrochloride",
+        "eldoper",
+        "lopamide"
+      ],
+      "drug_class": "Anti-diarrhoea medicine",
+      "rx": "otc",
+      "uses": "Slows loose motions.",
+      "how_to_take": "After a loose stool, exactly as the label says. Keep drinking fluids or ORS.",
+      "cautions": [
+        "Not for children without a doctor.",
+        "Do not use if there is blood in the stool or high fever."
+      ],
+      "side_effects": [
+        "Constipation",
+        "Stomach cramps",
+        "Dizziness"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "eldoper",
+        "imodium",
+        "lopamide"
+      ]
+    },
+    {
+      "id": "levocetirizine",
+      "name": "Levocetirizine",
+      "aliases": [
+        "levocet",
+        "xyzal",
+        "vozet",
+        "levocetirizine hydrochloride"
+      ],
+      "drug_class": "Allergy medicine (antihistamine)",
+      "rx": "otc",
+      "uses": "Relieves sneezing, runny nose, itching and allergic skin rash.",
+      "how_to_take": "Once a day, usually in the evening.",
+      "cautions": [
+        "May cause sleepiness; take care while driving.",
+        "Avoid alcohol."
+      ],
+      "side_effects": [
+        "Sleepiness",
+        "Dry mouth",
+        "Tiredness"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "levocet",
+        "vozet",
+        "xyzal"
+      ]
+    },
+    {
+      "id": "fexofenadine",
+      "name": "Fexofenadine",
+      "aliases": [
+        "allegra",
+        "fexova",
+        "fexidine",
+        "telfast"
+      ],
+      "drug_class": "Allergy medicine (antihistamine)",
+      "rx": "otc",
+      "uses": "Relieves sneezing, runny nose, itchy eyes and hives.",
+      "how_to_take": "Once or twice a day with water, not with fruit juice.",
+      "cautions": [
+        "Avoid taking with fruit juice.",
+        "Ask a doctor for children."
+      ],
+      "side_effects": [
+        "Headache",
+        "Drowsiness (less than older medicines)",
+        "Nausea"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "allegra",
+        "fexidine",
+        "fexova",
+        "telfast"
+      ]
+    },
+    {
+      "id": "montelukast",
+      "name": "Montelukast",
+      "aliases": [
+        "montair",
+        "singulair",
+        "montek",
+        "romilast"
+      ],
+      "drug_class": "Asthma and allergy medicine",
+      "rx": "rx",
+      "uses": "Helps prevent asthma attacks and allergic nose symptoms.",
+      "how_to_take": "Once a day in the evening; it prevents symptoms, it does not treat a sudden attack.",
+      "cautions": [
+        "Report mood changes, sleep trouble or unusual thoughts to your doctor.",
+        "Keep your rescue inhaler for sudden attacks."
+      ],
+      "side_effects": [
+        "Headache",
+        "Stomach upset",
+        "Tiredness"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "montair",
+        "montek",
+        "romilast",
+        "singulair"
+      ]
+    },
+    {
+      "id": "salbutamol",
+      "name": "Salbutamol",
+      "aliases": [
+        "asthalin",
+        "ventolin",
+        "salbutamol sulphate",
+        "albuterol",
+        "salbair"
+      ],
+      "drug_class": "Asthma reliever (bronchodilator)",
+      "rx": "rx",
+      "uses": "Opens the airways quickly in asthma and wheezing.",
+      "how_to_take": "As directed, by inhaler or tablet.",
+      "cautions": [
+        "If you need it more and more often, see your doctor.",
+        "Tell your doctor about heart problems."
+      ],
+      "side_effects": [
+        "Shaky hands",
+        "Fast heartbeat",
+        "Headache"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "asthalin",
+        "salbair",
+        "ventolin"
+      ]
+    },
+    {
+      "id": "amoxicillin",
+      "name": "Amoxicillin",
+      "aliases": [
+        "mox capsule",
+        "novamox",
+        "amoxil",
+        "amoxycillin",
+        "wymox"
+      ],
+      "drug_class": "Antibiotic (penicillin type)",
+      "rx": "rx",
+      "uses": "Treats bacterial infections of the chest, throat, ear, urine and skin.",
+      "how_to_take": "As prescribed, usually three times a day. Finish the full course.",
+      "cautions": [
+        "Tell your doctor if you are allergic to penicillin.",
+        "Antibiotics do not work for colds or flu."
+      ],
+      "side_effects": [
+        "Loose stools",
+        "Nausea",
+        "Skin rash (stop and call your doctor)"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "amoxil",
+        "mox capsule",
+        "novamox",
+        "wymox"
+      ]
+    },
+    {
+      "id": "cefixime",
+      "name": "Cefixime",
+      "aliases": [
+        "taxim",
+        "zifi",
+        "suprax",
+        "cefix"
+      ],
+      "drug_class": "Antibiotic (cephalosporin)",
+      "rx": "rx",
+      "uses": "Treats bacterial infections such as throat, ear, urine and typhoid.",
+      "how_to_take": "As prescribed, once or twice a day. Finish the full course.",
+      "cautions": [
+        "Tell your doctor about penicillin allergy.",
+        "Antibiotics do not work for colds or flu."
+      ],
+      "side_effects": [
+        "Loose stools",
+        "Stomach upset",
+        "Skin rash"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "cefix",
+        "suprax",
+        "taxim",
+        "zifi"
+      ]
+    },
+    {
+      "id": "cefuroxime",
+      "name": "Cefuroxime",
+      "aliases": [
+        "zocef",
+        "ceftin",
+        "cefakind",
+        "cefuroxime axetil"
+      ],
+      "drug_class": "Antibiotic (cephalosporin)",
+      "rx": "rx",
+      "uses": "Treats bacterial infections of the chest, throat, ear and urine.",
+      "how_to_take": "Take after food as prescribed. Finish the full course.",
+      "cautions": [
+        "Tell your doctor about penicillin allergy.",
+        "Antibiotics do not work for colds or flu."
+      ],
+      "side_effects": [
+        "Loose stools",
+        "Nausea",
+        "Skin rash"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "cefakind",
+        "ceftin",
+        "zocef"
+      ]
+    },
+    {
+      "id": "ciprofloxacin",
+      "name": "Ciprofloxacin",
+      "aliases": [
+        "ciplox",
+        "cifran",
+        "ciprobay",
+        "ciprodac"
+      ],
+      "drug_class": "Antibiotic (fluoroquinolone)",
+      "rx": "rx",
+      "uses": "Treats bacterial infections such as urine, stomach and chest infections.",
+      "how_to_take": "As prescribed, twice a day with water. Finish the full course.",
+      "cautions": [
+        "Report tendon pain or swelling and stop the medicine.",
+        "Avoid antacids and dairy at the same time."
+      ],
+      "side_effects": [
+        "Nausea",
+        "Loose stools",
+        "Dizziness"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "cifran",
+        "ciplox",
+        "ciprobay",
+        "ciprodac"
+      ]
+    },
+    {
+      "id": "levofloxacin",
+      "name": "Levofloxacin",
+      "aliases": [
+        "levoflox",
+        "levaquin",
+        "loxof",
+        "tavanic"
+      ],
+      "drug_class": "Antibiotic (fluoroquinolone)",
+      "rx": "rx",
+      "uses": "Treats bacterial infections of the chest, sinus, urine and skin.",
+      "how_to_take": "Once a day as prescribed. Finish the full course.",
+      "cautions": [
+        "Report tendon pain and stop the medicine.",
+        "Avoid taking with antacids at the same time."
+      ],
+      "side_effects": [
+        "Nausea",
+        "Headache",
+        "Dizziness"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "levaquin",
+        "levoflox",
+        "loxof",
+        "tavanic"
+      ]
+    },
+    {
+      "id": "doxycycline",
+      "name": "Doxycycline",
+      "aliases": [
+        "vibramycin",
+        "doxt",
+        "microdox"
+      ],
+      "drug_class": "Antibiotic (tetracycline)",
+      "rx": "rx",
+      "uses": "Treats chest, skin, eye and tick-borne infections, and acne.",
+      "how_to_take": "After food with a full glass of water; stay upright for 30 minutes.",
+      "cautions": [
+        "Avoid sun exposure; skin can burn easily.",
+        "Not for pregnancy or young children."
+      ],
+      "side_effects": [
+        "Nausea",
+        "Sun sensitivity",
+        "Stomach upset"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "doxt",
+        "microdox",
+        "vibramycin"
+      ]
+    },
+    {
+      "id": "metronidazole",
+      "name": "Metronidazole",
+      "aliases": [
+        "flagyl",
+        "metrogyl",
+        "metron",
+        "aldezol"
+      ],
+      "drug_class": "Antibiotic and anti-parasite medicine",
+      "rx": "rx",
+      "uses": "Treats infections of the gut, mouth, vagina and some abscesses.",
+      "how_to_take": "After food, usually two or three times a day. Finish the course.",
+      "cautions": [
+        "Do not drink alcohol during the course and for 2 days after.",
+        "Tell your doctor about liver problems."
+      ],
+      "side_effects": [
+        "Metallic taste",
+        "Nausea",
+        "Dark urine"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "aldezol",
+        "flagyl",
+        "metrogyl",
+        "metron"
+      ]
+    },
+    {
+      "id": "fluconazole",
+      "name": "Fluconazole",
+      "aliases": [
+        "forcan",
+        "zocon",
+        "diflucan",
+        "fluka"
+      ],
+      "drug_class": "Antifungal medicine",
+      "rx": "rx",
+      "uses": "Treats fungal infections such as vaginal, mouth and skin infections.",
+      "how_to_take": "Often a single dose or once a day, as prescribed.",
+      "cautions": [
+        "Tell your doctor about liver problems and other medicines.",
+        "Not for use in pregnancy unless advised."
+      ],
+      "side_effects": [
+        "Headache",
+        "Nausea",
+        "Stomach pain"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "diflucan",
+        "fluka",
+        "forcan",
+        "zocon"
+      ]
+    },
+    {
+      "id": "albendazole",
+      "name": "Albendazole",
+      "aliases": [
+        "zentel",
+        "bandy",
+        "albenza",
+        "alworm"
+      ],
+      "drug_class": "Worm medicine (anthelmintic)",
+      "rx": "rx",
+      "uses": "Treats intestinal worm infections.",
+      "how_to_take": "Usually a single dose with food, as prescribed.",
+      "cautions": [
+        "Not for use in pregnancy.",
+        "Repeat dose only if the doctor says so."
+      ],
+      "side_effects": [
+        "Stomach pain",
+        "Headache",
+        "Dizziness"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "albenza",
+        "alworm",
+        "bandy",
+        "zentel"
+      ]
+    },
+    {
+      "id": "prednisolone",
+      "name": "Prednisolone",
+      "aliases": [
+        "wysolone",
+        "omnacortil",
+        "deltacortril",
+        "predmet"
+      ],
+      "drug_class": "Steroid medicine (corticosteroid)",
+      "rx": "rx",
+      "uses": "Reduces inflammation in allergies, asthma, arthritis and many other conditions.",
+      "how_to_take": "In the morning with food. Do not stop suddenly after long use.",
+      "cautions": [
+        "Long courses need medical supervision.",
+        "Tell your doctor about diabetes or infections."
+      ],
+      "side_effects": [
+        "Increased appetite",
+        "Mood changes",
+        "Higher blood sugar"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "deltacortril",
+        "omnacortil",
+        "predmet",
+        "wysolone"
+      ]
+    },
+    {
+      "id": "allopurinol",
+      "name": "Allopurinol",
+      "aliases": [
+        "zyloric",
+        "zyloprim",
+        "allopurinol ip",
+        "alopur"
+      ],
+      "drug_class": "Gout medicine",
+      "rx": "rx",
+      "uses": "Lowers uric acid to prevent gout attacks and kidney stones.",
+      "how_to_take": "Once a day after food, with plenty of water.",
+      "cautions": [
+        "Stop and call your doctor if a skin rash appears.",
+        "Do not start during an acute attack unless advised."
+      ],
+      "side_effects": [
+        "Skin rash",
+        "Stomach upset",
+        "Gout flare early on"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "alopur",
+        "zyloprim",
+        "zyloric"
+      ]
+    },
+    {
+      "id": "tamsulosin",
+      "name": "Tamsulosin",
+      "aliases": [
+        "urimax",
+        "flomax",
+        "veltam",
+        "contiflo"
+      ],
+      "drug_class": "Prostate medicine (alpha blocker)",
+      "rx": "rx",
+      "uses": "Eases urine flow in men with an enlarged prostate.",
+      "how_to_take": "Once a day after the same meal each day; swallow whole.",
+      "cautions": [
+        "Stand up slowly; it can cause dizziness.",
+        "Tell your eye surgeon if you plan cataract surgery."
+      ],
+      "side_effects": [
+        "Dizziness",
+        "Stuffy nose",
+        "Abnormal ejaculation"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "contiflo",
+        "flomax",
+        "urimax",
+        "veltam"
+      ]
+    },
+    {
+      "id": "cholecalciferol",
+      "name": "Cholecalciferol (Vitamin D3)",
+      "aliases": [
+        "uprise",
+        "d-rise",
+        "calcirol",
+        "vitamin d3",
+        "cholecalciferol ip"
+      ],
+      "drug_class": "Vitamin supplement",
+      "rx": "otc",
+      "uses": "Treats and prevents vitamin D deficiency for bones and muscles.",
+      "how_to_take": "Weekly or daily as the label says, preferably with a meal containing fat.",
+      "cautions": [
+        "Too much vitamin D can raise calcium; follow the schedule.",
+        "Ask a doctor if you have kidney stones."
+      ],
+      "side_effects": [
+        "Usually well tolerated",
+        "Rarely: nausea or constipation"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "calcirol",
+        "d-rise",
+        "uprise"
+      ]
+    },
+    {
+      "id": "ferrous",
+      "name": "Iron (Ferrous ascorbate)",
+      "aliases": [
+        "orofer",
+        "ferrous ascorbate",
+        "ferrous sulphate",
+        "autrin",
+        "dexorange"
+      ],
+      "drug_class": "Iron supplement",
+      "rx": "otc",
+      "uses": "Treats and prevents iron-deficiency anaemia.",
+      "how_to_take": "On an empty stomach if you can, or after food if it upsets you. Keep away from tea and milk.",
+      "cautions": [
+        "Keep out of reach of children; iron overdose is dangerous.",
+        "Tell your doctor if stools turn very dark with pain."
+      ],
+      "side_effects": [
+        "Dark stools",
+        "Constipation",
+        "Stomach upset"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "autrin",
+        "dexorange",
+        "orofer"
+      ]
+    },
+    {
+      "id": "calcium",
+      "name": "Calcium carbonate",
+      "aliases": [
+        "shelcal",
+        "calcium carbonate",
+        "calcimax",
+        "gemcal"
+      ],
+      "drug_class": "Calcium supplement",
+      "rx": "otc",
+      "uses": "Supports bones and treats calcium deficiency.",
+      "how_to_take": "After food; split large doses through the day.",
+      "cautions": [
+        "Tell your doctor about kidney stones.",
+        "Take 2 hours apart from some medicines such as thyroid tablets and some antibiotics."
+      ],
+      "side_effects": [
+        "Constipation",
+        "Gas",
+        "Bloating"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "calcimax",
+        "gemcal",
+        "shelcal"
+      ]
+    },
+    {
+      "id": "methylcobalamin",
+      "name": "Methylcobalamin (Vitamin B12)",
+      "aliases": [
+        "methycobal",
+        "nurokind",
+        "mecobalamin",
+        "vitamin b12",
+        "neurobion"
+      ],
+      "drug_class": "Vitamin supplement",
+      "rx": "otc",
+      "uses": "Treats vitamin B12 deficiency and helps nerve health.",
+      "how_to_take": "Once a day or as prescribed, usually after food.",
+      "cautions": [
+        "Long-term deficiency needs a doctor’s check.",
+        "Do not use as a cure for numbness without a diagnosis."
+      ],
+      "side_effects": [
+        "Usually well tolerated",
+        "Rarely: nausea or headache"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "methycobal",
+        "neurobion",
+        "nurokind"
+      ]
+    },
+    {
+      "id": "folic_acid",
+      "name": "Folic acid",
+      "aliases": [
+        "folvite",
+        "folic acid ip",
+        "folinext",
+        "vitamin b9"
+      ],
+      "drug_class": "Vitamin supplement",
+      "rx": "otc",
+      "uses": "Prevents and treats folate deficiency and anaemia; important in pregnancy.",
+      "how_to_take": "Once a day as the label or your doctor says.",
+      "cautions": [
+        "Tell your doctor if you have anaemia of unknown cause.",
+        "Do not exceed the label dose."
+      ],
+      "side_effects": [
+        "Usually well tolerated",
+        "Rarely: nausea or bloating"
+      ],
+      "source": "General drug-label summary (reference only, unverified)",
+      "status": "unverified",
+      "brands": [
+        "folinext",
+        "folvite"
+      ]
+    }
+  ],
+  "batch_alerts": [
+    {
+      "medicine_id": "med_statora10",
+      "batch": "ST-2603",
+      "source": "Monthly quality alert list (demo)",
+      "listed_on": "2026-11-18",
+      "reason": "Listed as \"not of standard quality\" in a demo alert list"
+    },
+    {
+      "medicine_id": "med_azithro500_ge",
+      "batch": "GZ-2610",
+      "source": "Monthly quality alert list (demo)",
+      "listed_on": "2026-11-25",
+      "reason": "Listed as \"not of standard quality\" in a demo alert list"
+    }
+  ]
+}

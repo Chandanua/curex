@@ -1,0 +1,10 @@
+{
+  "name": "@trustmed/shared",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Constants and IST time helpers shared by the server and the web app",
+  "exports": {
+    "./*": "./*"
+  }
+}

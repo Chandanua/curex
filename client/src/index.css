@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", "Nirmala UI", system-ui, -apple-system, Roboto, "Noto Sans", "Noto Sans Kannada", "Noto Sans Devanagari", sans-serif;
+}
+
+html, body, #root { min-height: 100%; }
+body {
+  color: #1e1b3a;
+  background: linear-gradient(160deg, #f5f3ff 0%, #f0fdfa 55%, #fffbeb 100%) fixed;
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+}
+/* The app is light only, on purpose. */
+:root { color-scheme: light; }
+
+.card { background: #fff; border: 1px solid rgb(226 232 240 / 0.9); border-radius: 1.1rem; box-shadow: 0 1px 2px rgb(76 29 149 / 0.04), 0 8px 24px -12px rgb(76 29 149 / 0.12); }
+.input { width: 100%; border-radius: .75rem; border: 1px solid #e2e8f0; background: #fff; padding: .6rem .85rem; outline: none; transition: .15s; }
+.input:focus { border-color: #a78bfa; box-shadow: 0 0 0 4px #ede9fe; }
+.tabular { font-variant-numeric: tabular-nums; }
+.scroll-thin::-webkit-scrollbar { width: 8px; height: 8px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: #ddd6fe; border-radius: 8px; }
+
+@keyframes pop { 0% { transform: scale(.85); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
+@keyframes slideIn { 0% { transform: translateX(24px); opacity: 0 } 100% { transform: none; opacity: 1 } }
+@keyframes floatUp { 0% { transform: translateY(8px); opacity: 0 } 15% { opacity: 1 } 100% { transform: translateY(-48px); opacity: 0 } }
+@keyframes ring { 0%,100% { transform: rotate(0) } 10%,30%,50% { transform: rotate(-14deg) } 20%,40%,60% { transform: rotate(14deg) } 70% { transform: rotate(0) } }
+@keyframes flash { 0% { box-shadow: 0 0 0 0 rgb(139 92 246 / .7) } 100% { box-shadow: 0 0 0 14px rgb(139 92 246 / 0) } }
+.anim-pop { animation: pop .18s ease-out; }
+.anim-slide { animation: slideIn .22s ease-out; }
+.anim-float { animation: floatUp 2.4s ease-out forwards; }
+.anim-ring { animation: ring 1s ease-in-out infinite; transform-origin: top center; }
+.anim-flash { animation: flash .9s ease-out; }

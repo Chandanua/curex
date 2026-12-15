@@ -1,0 +1,25 @@
+{
+  "name": "trustmed-curex",
+  "version": "2.0.0",
+  "private": true,
+  "description": "TRUSTMED (CUREX Problem Statement 25) - photo-based medicine trust check, evidence, comparison, doctor review and dose reminders. Software only.",
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c cyan,magenta \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server",
+    "demo": "npm run build && npm run start -w server",
+    "seed": "npm run seed -w server",
+    "test": "npm test -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}

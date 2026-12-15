@@ -1,0 +1,32 @@
+[
+ {
+  "id": "pyrexol500",
+  "brand": "Pyrexol 500",
+  "generic": "Paracetamol Tablets IP 500 mg"
+ },
+ {
+  "id": "jancare-metformin500",
+  "brand": "JanCare Metformin 500",
+  "generic": "Metformin Hydrochloride Tablets IP 500 mg"
+ },
+ {
+  "id": "statora10",
+  "brand": "Statora 10",
+  "generic": "Atorvastatin Calcium Tablets IP 10 mg"
+ },
+ {
+  "id": "zentrix650",
+  "brand": "Zentrix 650",
+  "generic": "Paracetamol Tablets IP 650 mg"
+ },
+ {
+  "id": "cetrova10",
+  "brand": "Cetrova 10",
+  "generic": "Cetirizine Hydrochloride Tablets IP 10 mg"
+ },
+ {
+  "id": "amlorae5",
+  "brand": "Amlorae 5",
+  "generic": "Amlodipine Besylate Tablets IP 5 mg"
+ }
+]
